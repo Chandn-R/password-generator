@@ -1,5 +1,5 @@
 {
-  "name": "project01",
+  "name": "password-generator",
   "version": "0.0.1",
   "private": true,
   "scripts": {
@@ -10,13 +10,18 @@
     "test": "jest"
   },
   "dependencies": {
-    "react": "19.1.1",
-    "react-native": "0.82.0",
+    "@hookform/resolvers": "^5.2.2",
     "@react-native/new-app-screen": "0.82.0",
-    "react-native-safe-area-context": "^5.5.2"
+    "react": "19.1.1",
+    "react-hook-form": "^7.65.0",
+    "react-native": "0.82.0",
+    "react-native-paper": "^5.14.5",
+    "react-native-safe-area-context": "^5.5.2",
+    "zod": "^4.1.12"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
+    "@babel/plugin-transform-export-namespace-from": "^7.27.1",
     "@babel/preset-env": "^7.25.3",
     "@babel/runtime": "^7.25.0",
     "@react-native-community/cli": "20.0.0",
